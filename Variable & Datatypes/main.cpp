@@ -11,4 +11,5 @@ int main(){
   //updation or manipulation:
   //age phle se define kr chuke hai bas ab usse upadte krna hai
   //age=101;
+  return 0;
 }
